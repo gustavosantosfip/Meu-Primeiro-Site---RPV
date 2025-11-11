@@ -53,7 +53,7 @@
 }
 
 .logo-circle:hover {
-   background-color: #c4a15a;
+   background-color: #13c913;
    transform: rotate(10deg);
 }
 
@@ -61,11 +61,11 @@
    font-size: 26px;
    font-weight: 700;
    color: #2e7d32;
-   margin-bottom: 2px;
+   margin-bottom: -5px;
 }
 
 .subtitle {
-   font-size: 14px;
+   font-size: 17px;
    color: #666;
    font-weight: 400;
 }
@@ -186,20 +186,24 @@ nav ul li a:hover {
    justify-content: center;
    align-items: center;
    position: relative;
-   padding-top: 180px;
+   padding-top: 90px;
+
 }
 
 .principal h2 {
    font-size: 48px;
    color: rgb(255, 255, 255);
    text-shadow: 2px 4px 8px black;
-   margin-bottom: 10px;
+   bottom: 55px;
+   position: relative;
 }
 
 .principal p {
    font-size: 24px;
    color: white;
    text-shadow: 1px 3px 6px black;
+   bottom: 55px;
+   position: relative;
 }
 
 
